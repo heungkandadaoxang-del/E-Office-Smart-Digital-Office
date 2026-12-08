@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --eoffice-primary: #1E4FD8;
+    --eoffice-primary-hover: #173EB0;
+    --eoffice-green: #22A06B;
+    --eoffice-orange: #F59E0B;
+    --eoffice-purple: #6D5BD0;
+  }
+
+  html {
+    font-family: 'Noto Sans Lao', 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  html[lang="lo"] {
+    font-family: 'Noto Sans Lao', 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  html[lang="en"] {
+    font-family: 'Inter', 'Noto Sans Lao', system-ui, -apple-system, sans-serif;
+  }
+
+  .font-mono,
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+}
+
+.eoffice-canvas-bg {
+  background-color: #F4F7FC;
+  background-image:
+    radial-gradient(circle at 12% 0%, rgba(30, 79, 216, 0.06) 0%, transparent 45%),
+    radial-gradient(circle at 92% 8%, rgba(109, 91, 208, 0.05) 0%, transparent 40%);
+}
+
+/* Custom subtle scrollbars for enterprise tables and panels */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.4);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.6);
+}
